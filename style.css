@@ -1,0 +1,429 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('pur.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  overflow-x: hidden;
+  position: relative;
+}
+header, footer {
+  border: none;
+  box-shadow: none;
+  background: transparent;
+}
+.site-title {
+  margin: 0;
+  font-size: 2rem;
+  color: #000000;
+  text-shadow: 0 0 15px #00ffff00;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+ header, footer {
+  text-align: left;
+  background: transparent;
+  padding: 1rem;
+}
+nav a {
+    color: rgb(255, 255, 255);
+    margin: 0 1rem;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+ .hero h1 {
+    font-size: 3.5rem;
+    color: #00ffff;
+    text-shadow: 0 0 15px #00ffff, 0 0 30px #00ffff;
+    font-weight: 700;
+    animation: glowPulse 2s infinite alternate;
+  }
+   @keyframes glowPulse {
+    from { text-shadow: 0 0 15px #00ffff; }
+    to { text-shadow: 0 0 25px #00ffff, 0 0 35px #00ffff; }
+  }
+  .hero, .features {
+    color: #000;
+  text-align: center;
+  position: relative;
+   margin-top: 120px; 
+}
+  .welcome-text {
+    font-size: 4.5rem;
+    color: #100639;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #0099cc;
+    animation: bounceIn 1.5s ease;
+}
+.btn {
+    background:linear-gradient(135deg, #1f1c2c, #928dab);
+    color: #000;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    animation: pulse 2s infinite;
+  }
+   .shop-now {
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 0 10px #00c6ff;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+  }
+  .shop-now:hover {
+  transform: scale(1.1);
+    box-shadow: 0 0 20px #00c6ff;
+  }
+  @keyframes bounceIn {
+    0% { transform: translateY(-40px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 #0ff; }
+    70% { box-shadow: 0 0 0 10px transparent; }
+    100% { box-shadow: 0 0 0 0 transparent; }
+  }
+   .features {
+  text-align: center;
+  padding: 80px 20px; /* INCREASED padding-top */
+  background: transparent;
+}
+   .feature-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+   .feature {
+    background: #333;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+     color: white;
+    transition: transform 0.3s;
+  }
+  
+  .feature:hover {
+    transform: scale(1.05);
+    background: #0ff;
+    color: #000;
+  }
+
+  
+  
+  .details-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+  justify-items: center;
+}
+
+.product-card {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(135deg, #521a8a, #54105d); /* Purple to Magenta */
+  color: #ffffff;/* ensure text is readable on light background */
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  transition: transform 0.3s ease;
+  overflow: hidden;
+}
+
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.4);
+}
+
+.product-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.product-card h2 {
+  font-size: 16px;
+  margin: 5px 0 2px;
+}
+
+.product-card p {
+  font-size: 12px;
+  margin: 2px 0;
+}
+
+/* Buttons */
+.product-card button,
+.product-card form button {
+  font-size: 12px;
+  padding: 6px 12px;
+  margin: 4px 2px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0, 255, 255, 0.3);
+}
+
+.add-to-cart {
+  background: linear-gradient(135deg, #00ffb8, #00c2ff);
+  color: black;
+}
+
+.buy-now {
+  background: linear-gradient(135deg, #2f032f, #031933);
+  color: white;
+}
+
+.add-to-cart:hover,
+.buy-now:hover {
+  transform: scale(1.05);
+}
+
+  
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  
+.category-section {
+  margin-bottom: 40px;
+}
+
+.product {
+  background:linear-gradient(135deg, #2c3e50, #bdc3c7); 
+    color: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  color: #fffefe;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product img {
+  max-width: 200px;
+  border-radius: 10px;
+}
+
+.product-details {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.info {
+  max-width: 600px;
+}
+
+.info h2 {
+  margin: 0;
+  color: #dababa;
+}
+
+.info p {
+  margin: 6px 0;
+}
+
+
+.buttons {
+  margin-top: 10px;
+}
+
+.buy-now, .add-to-cart {
+  padding: 12px 24px;
+  margin: 10px 5px;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 255, 255, 0.3);
+}
+
+.buy-now {
+  background: linear-gradient(135deg,  #7d2c7d, #89d78d);
+  color: #0a0a0a;
+}
+
+.add-to-cart {
+  background: linear-gradient(135deg, #00ffb8, #00c2ff);
+  color: #000;
+}
+
+.buy-now:hover, .add-to-cart:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.7);
+}
+
+
+/* Dropdown styles */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background-color: #333;
+  color: white;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 140px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 10px 12px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f2f2f2;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Login/Sign Up buttons */
+.login-btn, .logout-btn {
+  margin-left: 10px;
+  padding: 6px 10px;
+  background-color: #318537;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+
+
+.login-btn:hover {
+  opacity: 0.8;
+}
+
+/* Elegant Search Bar */
+.search-bar {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px 20px;
+  border-radius: 50px;
+  box-shadow: 0 0 15px rgba(93, 53, 107, 0.3);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  animation: fadeInSlide 1s ease-in-out;
+}
+
+.search-bar input[type="text"] {
+  border: none;
+  background: transparent;
+  color: #fff;
+  padding: 10px;
+  font-size: 16px;
+  outline: none;
+  width: 200px;
+  transition: width 0.4s ease;
+}
+
+.search-bar input[type="text"]:focus {
+  width: 280px;
+}
+
+.search-bar button {
+  background-color: #2684a9;
+  border: none;
+  border-radius: 50%;
+  color: white;
+  padding: 10px 14px;
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.search-bar button:hover {
+  background-color: #4b0c86;
+  transform: scale(1.1);
+}
+
+/* Fancy Animation */
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.search-error {
+  color: red;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+@keyframes glowingBackground {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+
+  
+
+    
